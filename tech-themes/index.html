@@ -13,7 +13,8 @@ const groups=[
 ['人形机器人',73,'sh601689 sz002050 sh688017','拓普集团、三花智控、绿的谐波'],
 ['金融科技',70,'sz300033 sh600570 sz300059','同花顺、恒生电子、东方财富'],
 ['CPO / 光通信','—','sz300308 sz300502 sz300394','中际旭创、新易盛、天孚通信'],
-['PCB / 印制电路板','—','sz002463 sz300476 sz002916','沪电股份、胜宏科技、深南电路']
+['PCB / 印制电路板','—','sz002463 sz300476 sz002916','沪电股份、胜宏科技、深南电路'],
+['国产半导体','—','sh688981 sz002371 sh688012','中芯国际、北方华创、中微公司']
 ].map(([name,score,s,names])=>({name,score,codes:s.split(' '),names}));
 const bench='sh000300',codes=[bench,...groups.flatMap(g=>g.codes)],bases={},history=[],counts={},alerts=new Set();
 const el=id=>document.getElementById(id),pct=n=>(n>=0?'+':'')+n.toFixed(2),mean=a=>a.reduce((x,y)=>x+y,0)/a.length;
@@ -44,13 +45,13 @@ function showBoards(items){
  const rows=document.createElement('p');rows.style='max-height:18rem;overflow:auto;white-space:pre-line';rows.textContent=b.members.map(([code,name,v])=>code+'　'+name+'　'+(v===null?'缺报价':pct(v)+'%')).join('\n');d.append(rows);area.append(d)}
  el('breadthTime').textContent='云端定时统计 · 点开板块可核对每只股票。';
 }
-async function fetchBreadth(){for(const base of ['https://raw.githubusercontent.com/maxzhou1986-debug/Maxzzz/main/tech-themes/','./']){try{const r=await fetch(base+'breadth.json?v='+Math.floor(Date.now()/60000),{cache:'no-store'});if(!r.ok)continue;const data=await r.json();if(data.length!==8)continue;showBoards(data);return}catch{}}el('breadthTime').textContent='板块数据刷新失败，已载入的数据保留。'}
+async function fetchBreadth(){for(const base of ['https://raw.githubusercontent.com/maxzhou1986-debug/Maxzzz/main/tech-themes/','./']){try{const r=await fetch(base+'breadth.json?v='+Math.floor(Date.now()/60000),{cache:'no-store'});if(!r.ok)continue;const data=await r.json();if(data.length!==groups.length)continue;showBoards(data);return}catch{}}el('breadthTime').textContent='板块数据刷新失败，已载入的数据保留。'}
 fetchBreadth();setInterval(fetchBreadth,60000);
 tick();setInterval(tick,60000);
 const chartData={minutes:{},daily:{}};
-const palette=['#65dfbe','#7abaff','#e8be68','#d393ff','#ff8b96','#b9dc71','#ff9b60','#e3ecff'];
-const reps=['sh600118','sz002230','sh688567','sz002920','sh601689','sz300033','sz300308','sz002463'];
-const repNames=['中国卫星','科大讯飞','孚能科技','德赛西威','拓普集团','同花顺','中际旭创','沪电股份'];
+const palette=['#65dfbe','#7abaff','#e8be68','#d393ff','#ff8b96','#b9dc71','#ff9b60','#e3ecff','#f4dc77'];
+const reps=['sh600118','sz002230','sh688567','sz002920','sh601689','sz300033','sz300308','sz002463','sh688981'];
+const repNames=['中国卫星','科大讯飞','孚能科技','德赛西威','拓普集团','同花顺','中际旭创','沪电股份','中芯国际'];
 const chosen=new Set(groups.map((_,i)=>i));
 const tradingSlot=t=>{const n=Number(t.slice(0,2))*60+Number(t.slice(2));return n<=690?n-570:n-660};
 const svg=(w,h,body)=>'<svg role="img" width="100%" viewBox="0 0 '+w+' '+h+'" xmlns="http://www.w3.org/2000/svg">'+body+'</svg>';
@@ -96,8 +97,8 @@ async function loadCloud(){
  const url='https://raw.githubusercontent.com/maxzhou1986-debug/Maxzzz/main/tech-themes/snapshot.json?t='+Math.floor(Date.now()/60000);
  const response=await fetch(url,{cache:'no-store'});if(!response.ok)return;
  const snap=await response.json();
- if(!Object.keys(chartData.minutes).length || el('chartfeed').textContent.includes('连接')){chartData.minutes=snap.minutes;chartData.daily=snap.daily;redraw();el('chartfeed').textContent='云端快照 · '+snap.asof}
- if(el('leader').textContent==='盘中强弱榜' && snap.ranking){draw(snap.ranking);el('status').textContent='云端行情 · '+snap.asof;el('leader').textContent='快照领跑 · '+snap.ranking[0].name}
+ if(!Object.keys(chartData.minutes).length || !el('chartfeed').textContent.startsWith('分时行情已刷新')){chartData.minutes=snap.minutes;chartData.daily=snap.daily;redraw();el('chartfeed').textContent='云端快照 · '+snap.asof}
+ if(!el('leader').textContent.startsWith('当日领跑') && snap.ranking){draw(snap.ranking);el('status').textContent='云端行情 · '+snap.asof;el('leader').textContent='快照领跑 · '+snap.ranking[0].name}
  }catch{}
 }
 loadCloud();setInterval(loadCloud,60000);new ResizeObserver(redraw).observe(el('lineplot').parentElement);refreshCharts();setInterval(refreshCharts,60000);
