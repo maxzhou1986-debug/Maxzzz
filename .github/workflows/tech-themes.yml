@@ -1,0 +1,33 @@
+name: Refresh A-share theme monitor
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'tech-themes/refresh.py'
+      - '.github/workflows/tech-themes.yml'
+  schedule:
+    - cron: '3,13,23,33,43,53 1-7 * * 1-5'
+permissions:
+  contents: write
+concurrency:
+  group: tech-themes-snapshot
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 tech-themes/refresh.py breadth
+      - name: Refresh chart snapshot
+        run: python3 tech-themes/refresh.py || echo "::warning::Quote source unavailable; preserving previous charts"
+      - run: |
+          git config user.name "theme-monitor-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add tech-themes/snapshot.json tech-themes/breadth.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh theme quotes and full board breadth"
+          git pull --rebase origin main
+          git push origin HEAD:main
