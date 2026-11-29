@@ -1,12 +1,18 @@
 name: Refresh A-share theme monitor
 on:
   workflow_dispatch:
+    inputs:
+      test_push:
+        description: Send a test notification to the subscribed devices
+        type: boolean
+        default: false
   push:
     paths:
       - 'tech-themes/refresh.py'
+      - 'tech-themes/notify.py'
       - '.github/workflows/tech-themes.yml'
   schedule:
-    - cron: '3,13,23,33,43,53 1-7 * * 1-5'
+    - cron: '3-58/5 1-7 * * 1-5'
 permissions:
   contents: write
 concurrency:
@@ -20,10 +26,22 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - name: Test mobile notification
+        if: inputs.test_push
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          test -n "$NTFY_TOPIC"
+          python3 tech-themes/notify.py --test
       - run: python3 tech-themes/refresh.py breadth
       - name: Refresh chart snapshot
         run: python3 tech-themes/refresh.py || echo "::warning::Quote source unavailable; preserving previous charts"
+      - name: Evaluate confirmed intraday signals
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python3 tech-themes/notify.py
       - run: |
+          if test -f tech-themes/push-state.json; then git add tech-themes/push-state.json; fi
           git config user.name "theme-monitor-bot"
           git config user.email "actions@users.noreply.github.com"
           git add tech-themes/snapshot.json tech-themes/breadth.json
