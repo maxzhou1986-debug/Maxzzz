@@ -1,0 +1,93 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A股科技主线监控</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#10171b;color:#e8f0ee;font:16px/1.6 "Microsoft YaHei",sans-serif}main{max-width:1060px;margin:auto;padding:5vh 5vw}header{border-top:4px solid #63d9bd;padding-top:18px}small,p,summary{color:#b2c3c3}h1{font-size:clamp(30px,5vw,54px);margin:8px 0}h2{font-size:20px}button{background:#8fe6ce;color:#102721;border:0;padding:10px 16px;border-radius:6px;font:inherit;cursor:pointer}section{background:#1b262b;border:1px solid #334249;border-radius:12px;padding:18px;margin-top:20px;overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap}td,th{text-align:right;padding:12px 9px;border-bottom:1px solid #334249}th{font-size:14px;color:#abc1bd}td:first-child,th:first-child{text-align:left}summary{cursor:pointer}#status{color:#90e0cd}li{margin:6px 0}#legend{display:flex;flex-wrap:wrap;gap:6px}#legend button{background:#25373e;border:1px solid #4a5e65;min-height:44px;font-size:14px;padding:6px 10px}#legend button[aria-pressed=false]{opacity:.45}#candles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}article{background:#131e23;padding:12px;border-radius:8px}article small{display:block}#lineplot{margin-top:12px}svg{display:block}details{margin-top:16px}@media(max-width:620px){main{padding:20px 12px}section{padding:12px}table,tbody{display:block}thead{display:none}tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:8px 0;border-bottom:1px solid #43545b}td{text-align:left;border:0;padding:3px;font-size:15px}td:first-child{grid-column:1/-1;font-weight:bold}td:not(:first-child):before{display:block;font-size:12px;color:#acbdbd}td:nth-child(2):before{content:'当日涨幅'}td:nth-child(3):before{content:'超额¹'}td:nth-child(4):before{content:'上涨家数'}td:nth-child(5):before{content:'近五日²'}td:nth-child(6):before{content:'原评分'}}</style>
+<main><header><small>A 股市场　/　主题轮动</small><h1>科技主线强弱监控</h1><p id="status" role="status">正在读取行情…</p><button id="bell">开启桌面提醒</button></header>
+<section><h2>分时走势对比</h2><p id="chartdate"></p><div id="legend" aria-label="选择对比主线"></div><div id="lineplot"></div><small id="chartfeed">载入已核对的行情快照</small></section><section><h2 id="leader">盘中强弱榜</h2><table><thead><tr><th>主线</th><th>当日涨幅</th><th>超额¹</th><th>上涨家数</th><th>近五日²</th><th>原评分</th></tr></thead><tbody id="rows"></tbody></table></section>
+<section><h2>代表股日 K 对比</h2><p id="krange"></p><div id="candles"></div></section><section><h2>转强提醒</h2><div id="log" aria-live="polite">等待符合条件的盘中信号。</div></section>
+<details><summary>样本、行情与提醒规则</summary><p>每条主线选三只观察股，等权计算。¹ 当日涨幅减沪深300涨幅，单位为百分点。² 当前价格相对五个交易日前收盘的收益，使用前复权日线。原评分来自聊天截图；新增主线以“—”显示。CPO 采用光模块与光器件产业链观察股。</p><ul id="samples"></ul><p>腾讯行情每分钟刷新。盘中连续两次新报价均满足以下条件时提醒：相对约15分钟前排名上升、超额扩大、至少两只上涨且上涨家数增加。同一轮只提醒一次。请保持页面打开并允许系统通知；浏览器休眠会暂停监控。</p></details></main>
+<script>
+const groups=[
+['商业航天 / 太空经济',88,'sh600118 sh600879 sh601698','中国卫星、航天电子、中国卫通'],
+['AI 应用 / 智能体',85,'sz002230 sz300418 sh688111','科大讯飞、昆仑万维、金山办公'],
+['固态电池',80,'sz300750 sz300014 sh688567','宁德时代、亿纬锂能、孚能科技'],
+['智能驾驶',77,'sz002920 sz002405 sh603596','德赛西威、四维图新、伯特利'],
+['人形机器人',73,'sh601689 sz002050 sh688017','拓普集团、三花智控、绿的谐波'],
+['金融科技',70,'sz300033 sh600570 sz300059','同花顺、恒生电子、东方财富'],
+['CPO / 光通信','—','sz300308 sz300502 sz300394','中际旭创、新易盛、天孚通信'],
+['PCB / 印制电路板','—','sz002463 sz300476 sz002916','沪电股份、胜宏科技、深南电路']
+].map(([name,score,s,names])=>({name,score,codes:s.split(' '),names}));
+const bench='sh000300',codes=[bench,...groups.flatMap(g=>g.codes)],bases={},history=[],counts={},alerts=new Set();
+const el=id=>document.getElementById(id),pct=n=>(n>=0?'+':'')+n.toFixed(2),mean=a=>a.reduce((x,y)=>x+y,0)/a.length;
+el('samples').innerHTML=groups.map(g=>'<li>'+g.name+' · '+g.names+'</li>').join('');
+function draw(list){el('rows').innerHTML=list.map(g=>'<tr><td>'+g.name+'</td><td>'+ (g.ret==null?'—':pct(g.ret)+'%')+'</td><td>'+(g.ex==null?'—':pct(g.ex))+'</td><td>'+(g.up==null?'—':g.up+' / 3')+'</td><td>'+(g.five==null?'—':pct(g.five)+'%')+'</td><td>'+g.score+'</td></tr>').join('')}
+draw(groups);
+function script(url,charset){return new Promise((ok,fail)=>{const s=document.createElement('script');function end(fn){clearTimeout(timer);s.remove();fn()}const timer=setTimeout(()=>end(fail),10000);s.onload=()=>end(ok);s.onerror=()=>end(fail);s.charset=charset;s.src=url;document.head.append(s)})}
+async function base(code,date){const key='daily_'+code;await script('https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param='+code+',day,,,12,qfq&_var='+key,'utf-8');const d=window[key]?.data?.[code],bars=(d?.qfqday||d?.day||[]).filter(r=>r[0].replaceAll('-','')<date);if(bars.length>=5)bases[code]=Number(bars.at(-5)[2])}
+let enabled=false,busy=false,day='',last='';
+el('bell').onclick=async()=>{try{enabled='Notification' in window && await Notification.requestPermission()==='granted';el('bell').textContent=enabled?'桌面提醒已开启':'通知未获授权 · 可查看页内提醒'}catch{el('bell').textContent='当前浏览器仅支持页内提醒'}};
+async function tick(){if(busy)return;busy=true;try{for(const c of codes)window['v_'+c]='';await script('https://qt.gtimg.cn/q='+codes.join(',')+'&t='+Date.now(),'gbk');const q=Object.fromEntries(codes.map(c=>[c,(window['v_'+c]||'').split('~')])),stamp=q[bench][30];if(!/^\d{14}$/.test(stamp))throw Error();const date=stamp.slice(0,8),time=stamp.slice(8,10)+':'+stamp.slice(10,12);
+if(day!==date){day=date;history.length=0;alerts.clear();Object.keys(counts).forEach(k=>delete counts[k]);Object.keys(bases).forEach(k=>delete bases[k]);await Promise.allSettled(codes.slice(1).map(c=>base(c,date)))}
+if(codes.some(c=>q[c][30]?.slice(0,8)!==date||!(+q[c][3]>0&&+q[c][4]>0)))throw Error();
+const change=c=>(q[c][3]/q[c][4]-1)*100;
+const list=groups.map(g=>({...g,ret:mean(g.codes.map(change)),ex:mean(g.codes.map(change))-change(bench),up:g.codes.filter(c=>change(c)>0).length,five:g.codes.every(c=>bases[c]>0)?mean(g.codes.map(c=>(q[c][3]/bases[c]-1)*100)):null})).sort((a,b)=>b.ex-a.ex);
+draw(list);el('leader').textContent='当日领跑 · '+list[0].name;el('status').textContent='最近行情　'+date.slice(0,4)+'-'+date.slice(4,6)+'-'+date.slice(6)+' '+time+'（北京时间）';
+const t=Date.parse(date.slice(0,4)+'-'+date.slice(4,6)+'-'+date.slice(6)+'T'+time+':'+stamp.slice(12)+'+08:00');
+if(last===stamp||Math.abs(Date.now()-t)>120000||!((time>='09:30'&&time<='11:30')||(time>='13:00'&&time<='15:00')))return;
+if(history.length&&t-history.at(-1).t>150000){history.length=0;alerts.clear();Object.keys(counts).forEach(k=>delete counts[k])}last=stamp;
+const prev=history.filter(h=>t-h.t>=840000&&t-h.t<=960000).at(-1);if(prev)list.forEach((g,i)=>{const j=prev.list.findIndex(p=>p.name===g.name),p=prev.list[j];if(i<j&&g.ex>p.ex&&g.up>=2&&g.up>p.up){counts[g.name]=(counts[g.name]||0)+1;if(counts[g.name]>=2&&!alerts.has(g.name)){alerts.add(g.name);const msg=g.name+'转强 · 第'+(j+1)+' → 第'+(i+1)+'，'+g.up+'/3 家上涨，超额 '+pct(g.ex)+' 个百分点';if(!el('log').children.length)el('log').textContent='';const line=document.createElement('p');line.textContent=time+'　'+msg;el('log').prepend(line);if(enabled)try{new Notification('A股主线提醒',{body:msg})}catch{}}}else{counts[g.name]=0;alerts.delete(g.name)}});history.push({t,list});while(history.length>20)history.shift()
+}catch{el('status').textContent='行情不可用或样本日期不齐，暂停信号 · 一分钟后重试';el('leader').textContent='盘中强弱榜';draw(groups);loadCloud()}finally{busy=false}}
+tick();setInterval(tick,60000);
+const chartData={minutes:{},daily:{}};
+const palette=['#65dfbe','#7abaff','#e8be68','#d393ff','#ff8b96','#b9dc71','#ff9b60','#e3ecff'];
+const reps=['sh600118','sz002230','sh688567','sz002920','sh601689','sz300033','sz300308','sz002463'];
+const repNames=['中国卫星','科大讯飞','孚能科技','德赛西威','拓普集团','同花顺','中际旭创','沪电股份'];
+const chosen=new Set(groups.map((_,i)=>i));
+const tradingSlot=t=>{const n=Number(t.slice(0,2))*60+Number(t.slice(2));return n<=690?n-570:n-660};
+const svg=(w,h,body)=>'<svg role="img" width="100%" viewBox="0 0 '+w+' '+h+'" xmlns="http://www.w3.org/2000/svg">'+body+'</svg>';
+const label=(x,y,s)=>'<text x="'+x+'" y="'+y+'" fill="#b2c3c3" font-size="12">'+s+'</text>';
+const rule=(x,y,x2,y2,c)=>'<line x1="'+x+'" y1="'+y+'" x2="'+x2+'" y2="'+y2+'" stroke="'+c+'"/>';
+function drawCharts(){
+ const date=Object.values(chartData.minutes).map(s=>s[0]).sort().at(-1);
+ const lines=groups.map(g=>{
+  const records=g.codes.map(c=>chartData.minutes[c]);
+  if(records.some(r=>!r||r[0]!==date||!(Number(r[1])>0)))return [];
+  const maps=records.map(r=>new Map(r[2].map(([t,p])=>[t,100*(p/r[1]-1)])));
+  return [...maps[0].keys()].filter(t=>((t>='0930'&&t<='1130')||(t>='1300'&&t<='1500'))&&maps.every(m=>m.has(t))).map(t=>[tradingSlot(t),mean(maps.map(m=>m.get(t)))]);
+ });
+ const width=Math.max(285,Math.min(900,el('lineplot').clientWidth)),left=42,right=width-8;
+ const bounds=lines.flatMap((l,i)=>chosen.has(i)?l.map(p=>p[1]):[]);
+ const lo=Math.min(-1,Math.floor(Math.min(...bounds))),hi=Math.max(1,Math.ceil(Math.max(...bounds)));
+ const y=v=>15+(hi-v)/(hi-lo)*178;
+ let body=[hi,0,lo].map(v=>label(0,y(v)+4,v+'%')+rule(left,y(v),right,y(v),'#415153')).join('');
+ lines.forEach((l,i)=>{if(chosen.has(i)&&l.length)body+='<polyline fill="none" stroke="'+palette[i]+'" stroke-width="2.3" points="'+l.map(([t,v])=>(left+t/240*(right-left)).toFixed(1)+','+y(v).toFixed(1)).join(' ')+'"/>'});
+ el('lineplot').innerHTML=svg(width,222,body+label(left,215,'09:30')+label(width/2-24,215,'午间休市')+label(right-33,215,'15:00'));
+ el('chartdate').textContent='行情日期 '+date+'　·　三股等权，基准为各股昨收';
+ const bars=reps.map(c=>(chartData.daily[c]||[]).slice(-21));
+ const candleSeries=bars.map(b=>b.slice(1).map(r=>r.slice(1,5).map(p=>(Number(p)/Number(b[0][2])-1)*100)));
+ const values=candleSeries.flat(2),min=Math.min(...values,0),max=Math.max(...values,1),cy=v=>10+(max-v)/(max-min)*85;
+ el('candles').innerHTML=candleSeries.map((series,i)=>{
+ let pic=rule(33,cy(0),245,cy(0),'#607072')+label(0,cy(0)+4,'0%');
+ series.forEach(([o,c,h,l],j)=>{const x=39+10.6*j,col=c>=o?'#ff9192':'#68d7b1';pic+=rule(x,cy(h),x,cy(l),col)+'<rect x="'+(x-3)+'" y="'+Math.min(cy(o),cy(c))+'" width="6" height="'+Math.max(1,Math.abs(cy(o)-cy(c)))+'" fill="'+col+'"/>'});
+ return '<article><b>'+groups[i].name+'</b><small>'+repNames[i]+'　'+reps[i].slice(2)+'</small>'+svg(250,116,pic+label(32,113,bars[i][1]?.[0]?.slice(5)||'')+label(205,113,bars[i].at(-1)?.[0]?.slice(5)||''))+'</article>'}).join('');
+ el('krange').textContent='近 20 个交易日 · 前复权 · 各图以窗口前一日收盘为 0%，共用 '+min.toFixed(1)+'% 至 +'+max.toFixed(1)+'% 的纵轴。红涨绿跌。';
+}
+groups.forEach((g,i)=>{const b=document.createElement('button');b.textContent=g.name.split(' /')[0];b.style.color=palette[i];b.setAttribute('aria-pressed','true');b.onclick=()=>{if(chosen.has(i)&&chosen.size===1)return;chosen.has(i)?chosen.delete(i):chosen.add(i);b.setAttribute('aria-pressed',String(chosen.has(i)));drawCharts()};el('legend').append(b)});
+let chartsBusy=false,chartRefresh=0;
+async function refreshCharts(){
+ if(chartsBusy)return;chartsBusy=true;
+ try{const result=await Promise.all(groups.flatMap(g=>g.codes).map(async c=>{const key='minute_'+c;await script('https://web.ifzq.gtimg.cn/appstock/app/minute/query?code='+c+'&_var='+key+'&t='+Date.now(),'utf-8');const d=window[key].data[c];return [c,[d.data.date,d.qt[c][4],d.data.data.map(s=>s.split(' ').slice(0,2))]]}));
+ chartData.minutes=Object.fromEntries(result);el('chartfeed').textContent='分时行情已刷新';drawCharts();
+ if(Date.now()-chartRefresh>300000){const entries=await Promise.all(reps.map(async c=>{const key='kline_'+c;await script('https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param='+c+',day,,,22,qfq&_var='+key+'&t='+Date.now(),'utf-8');const d=window[key].data[c];return [c,d.qfqday||d.day]}));chartData.daily=Object.fromEntries(entries);chartRefresh=Date.now();drawCharts()}
+ }catch{el('chartfeed').textContent='连接未完成，保留最近图表'}finally{chartsBusy=false}
+}
+function redraw(){if(Object.keys(chartData.minutes).length && reps.every(c=>chartData.daily[c]?.length>=21))drawCharts()}
+async function loadCloud(){
+ try{
+ const url='https://raw.githubusercontent.com/maxzhou1986-debug/Maxzzz/main/tech-themes/snapshot.json?t='+Math.floor(Date.now()/60000);
+ const response=await fetch(url,{cache:'no-store'});if(!response.ok)return;
+ const snap=await response.json();
+ if(!Object.keys(chartData.minutes).length || el('chartfeed').textContent.includes('连接')){chartData.minutes=snap.minutes;chartData.daily=snap.daily;redraw();el('chartfeed').textContent='云端快照 · '+snap.asof}
+ if(el('leader').textContent==='盘中强弱榜' && snap.ranking){draw(snap.ranking);el('status').textContent='云端行情 · '+snap.asof;el('leader').textContent='快照领跑 · '+snap.ranking[0].name}
+ }catch{}
+}
+loadCloud();setInterval(loadCloud,60000);new ResizeObserver(redraw).observe(el('lineplot').parentElement);refreshCharts();setInterval(refreshCharts,60000);
+</script></html>
