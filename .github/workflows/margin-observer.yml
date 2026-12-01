@@ -1,5 +1,7 @@
 name: Daily margin balance
 on:
+  push:
+    paths: ['.github/workflows/margin-observer.yml']
   workflow_dispatch:
   schedule:
     - cron: '17 1,4,12 * * *'
