@@ -1,0 +1,36 @@
+name: Daily margin balance
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 1,4,12 * * *'
+permissions:
+  contents: write
+concurrency: margin-observer-snapshot
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and validate financing balances
+        shell: python
+        run: |
+          import json, urllib.request, pathlib, datetime
+          url = "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPTA_RZRQ_LSHJ&columns=DIM_DATE,RZYE&pageSize=251&sortColumns=DIM_DATE&sortTypes=-1&source=WEB"
+          with urllib.request.urlopen(url, timeout=45) as response:
+              rows = json.load(response)["result"]["data"]
+          dates = [datetime.date.fromisoformat(row["DIM_DATE"][:10]) for row in rows]
+          assert len(rows) == 251 and dates == sorted(set(dates), reverse=True)
+          assert all(isinstance(row["RZYE"], (int, float)) and row["RZYE"] > 0 for row in rows)
+          path = pathlib.Path("margin-observer/daily.json")
+          assert dates[0].isoformat() >= json.loads(path.read_text())[0]["DIM_DATE"][:10]
+          path.write_text(json.dumps(rows, separators=(",", ":")) + "\n")
+      - name: Save latest disclosure
+        run: |
+          git add margin-observer/daily.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git commit -m "Update daily margin balances"
+          git pull --rebase
+          git push
