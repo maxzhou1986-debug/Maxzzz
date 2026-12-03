@@ -1,0 +1,65 @@
+name: A-share Sector Monitor
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'sector-monitor/monitor.py'
+      - '.github/workflows/sector-monitor.yml'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Probe quotes, send a test, or check the current session
+        type: choice
+        options: [probe, test-push, monitor]
+        default: probe
+  schedule:
+    - cron: '32-57/5 1 * * 1-5'
+    - cron: '2-57/5 2,5,6 * * 1-5'
+    - cron: '2-32/5 3 * * 1-5'
+    - cron: '2 7 * * 1-5'
+permissions:
+  contents: write
+concurrency:
+  group: sector-monitor
+  cancel-in-progress: false
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      BARK_KEY: ${{ secrets.BARK_KEY }}
+      MODE: ${{ inputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Validate minute prices and volume
+        if: github.event_name == 'push' || inputs.mode == 'probe'
+        run: python3 sector-monitor/monitor.py --probe
+      - name: Test iPhone delivery
+        if: inputs.mode == 'test-push' || github.event_name == 'push'
+        run: |
+          if [ -n "$BARK_KEY$NTFY_TOPIC" ] || [ "$MODE" = test-push ]; then
+            python3 sector-monitor/monitor.py --test-push
+          else
+            echo "::warning::No existing iPhone push secret. Configure NTFY_TOPIC or BARK_KEY."
+          fi
+      - name: Check current session
+        if: github.event_name == 'schedule' || inputs.mode == 'monitor'
+        run: python3 sector-monitor/monitor.py
+      - name: Save signal state
+        if: github.event_name == 'schedule' || inputs.mode == 'monitor'
+        run: |
+          test -f sector-monitor/state.json || exit 0
+          git add sector-monitor/state.json
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update sector monitor state'
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 2
+          done
+          exit 1
