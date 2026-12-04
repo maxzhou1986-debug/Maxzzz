@@ -1,181 +1,175 @@
 {
-  "session": "2026-12-04-930",
-  "updated_at": "2026-12-04T10:49:44.189198+08:00",
+  "session": "2026-12-04-1300",
+  "updated_at": "2026-12-04T14:46:00.267789+08:00",
   "stocks": {
     "全志科技": {
-      "time": "2026-12-04T10:49:00+08:00",
-      "price": 27.63,
-      "day_change_pct": 1.39,
-      "v5": 8684,
-      "previous_v5": 14031,
-      "high15": 27.66,
-      "stop_level": 27.44,
+      "time": "2026-12-04T14:46:00+08:00",
+      "price": 26.74,
+      "day_change_pct": -1.87,
+      "v5": 6882,
+      "previous_v5": 5917,
+      "high15": 26.89,
+      "stop_level": 26.68,
       "breakout": false,
-      "volume_stop": true
+      "volume_stop": false
     },
     "星宸科技": {
-      "time": "2026-12-04T10:49:00+08:00",
-      "price": 92.88,
-      "day_change_pct": 1.15,
-      "v5": 3405,
-      "previous_v5": 4955,
-      "high15": 93.69,
-      "stop_level": 92.29,
+      "time": "2026-12-04T14:46:00+08:00",
+      "price": 88.21,
+      "day_change_pct": -3.93,
+      "v5": 2569,
+      "previous_v5": 1303,
+      "high15": 88.65,
+      "stop_level": 88.22,
       "breakout": false,
-      "volume_stop": true
+      "volume_stop": false
     },
     "恒玄科技": {
-      "time": "2026-12-04T10:49:00+08:00",
-      "price": 118.8,
-      "day_change_pct": 1.16,
-      "v5": 234517,
-      "previous_v5": 166235,
-      "high15": 119.75,
-      "stop_level": 118.5,
+      "time": "2026-12-04T14:46:00+08:00",
+      "price": 116.1,
+      "day_change_pct": -1.14,
+      "v5": 113352,
+      "previous_v5": 100509,
+      "high15": 116.59,
+      "stop_level": 116.03,
       "breakout": false,
       "volume_stop": false
     },
     "瑞芯微": {
-      "time": "2026-12-04T10:49:00+08:00",
-      "price": 232.17,
-      "day_change_pct": 5.53,
-      "v5": 4731,
-      "previous_v5": 7802,
-      "high15": 232.66,
-      "stop_level": 230.5,
+      "time": "2026-12-04T14:46:00+08:00",
+      "price": 225.0,
+      "day_change_pct": 2.27,
+      "v5": 4289,
+      "previous_v5": 1424,
+      "high15": 225.6,
+      "stop_level": 224.28,
       "breakout": false,
-      "volume_stop": true
+      "volume_stop": false
     },
     "乐鑫科技": {
-      "time": "2026-12-04T10:49:00+08:00",
-      "price": 159.99,
-      "day_change_pct": 1.0,
-      "v5": 351372,
-      "previous_v5": 270353,
-      "high15": 159.96,
-      "stop_level": 157.92,
+      "time": "2026-12-04T14:46:00+08:00",
+      "price": 153.21,
+      "day_change_pct": -3.28,
+      "v5": 174065,
+      "previous_v5": 98569,
+      "high15": 153.68,
+      "stop_level": 153.06,
       "breakout": false,
       "volume_stop": false
     },
     "晶晨股份": {
-      "time": "2026-12-04T10:49:00+08:00",
-      "price": 89.28,
-      "day_change_pct": 1.69,
-      "v5": 162991,
-      "previous_v5": 351674,
-      "high15": 89.55,
-      "stop_level": 88.77,
+      "time": "2026-12-04T14:46:00+08:00",
+      "price": 87.2,
+      "day_change_pct": -0.68,
+      "v5": 327949,
+      "previous_v5": 164086,
+      "high15": 87.81,
+      "stop_level": 87.03,
       "breakout": false,
-      "volume_stop": true
+      "volume_stop": false
     },
     "寒武纪": {
-      "time": "2026-12-04T10:49:00+08:00",
-      "price": 1038.59,
-      "day_change_pct": 0.26,
-      "v5": 187141,
-      "previous_v5": 263896,
-      "high15": 1041.8,
-      "stop_level": 1033.26,
+      "time": "2026-12-04T14:46:00+08:00",
+      "price": 1011.33,
+      "day_change_pct": -2.37,
+      "v5": 329835,
+      "previous_v5": 136744,
+      "high15": 1017.7,
+      "stop_level": 1011.9,
       "breakout": false,
       "volume_stop": false
     },
     "海光信息": {
-      "time": "2026-12-04T10:49:00+08:00",
-      "price": 201.1,
-      "day_change_pct": -1.08,
-      "v5": 543557,
-      "previous_v5": 877685,
-      "high15": 201.2,
-      "stop_level": 199.35,
+      "time": "2026-12-04T14:46:00+08:00",
+      "price": 198.0,
+      "day_change_pct": -2.6,
+      "v5": 840741,
+      "previous_v5": 370740,
+      "high15": 198.8,
+      "stop_level": 196.86,
       "breakout": false,
-      "volume_stop": true
+      "volume_stop": false
     },
     "中芯国际": {
-      "time": "2026-12-04T10:49:00+08:00",
-      "price": 128.92,
-      "day_change_pct": -0.83,
-      "v5": 1316492,
-      "previous_v5": 1582549,
-      "high15": 128.86,
-      "stop_level": 127.4,
+      "time": "2026-12-04T14:46:00+08:00",
+      "price": 128.75,
+      "day_change_pct": -0.96,
+      "v5": 1756992,
+      "previous_v5": 500770,
+      "high15": 129.48,
+      "stop_level": 128.03,
       "breakout": false,
       "volume_stop": false
     },
     "创业板指": {
-      "time": "2026-12-04T10:49:00+08:00",
-      "price": 2452.81,
-      "day_change_pct": -0.47,
-      "v5": 4829496,
-      "previous_v5": 6277625,
-      "high15": 2463.19,
-      "stop_level": 2438.52,
+      "time": "2026-12-04T14:46:00+08:00",
+      "price": 2365.7,
+      "day_change_pct": -4.01,
+      "v5": 3755073,
+      "previous_v5": 2895696,
+      "high15": 2372.15,
+      "stop_level": 2359.35,
       "breakout": false,
       "volume_stop": false
     },
     "科创50": {
-      "time": "2026-12-04T10:49:00+08:00",
-      "price": 1389.6,
-      "day_change_pct": 0.46,
-      "v5": 229554,
-      "previous_v5": 359590,
-      "high15": 1389.32,
-      "stop_level": 1376.8,
+      "time": "2026-12-04T14:46:00+08:00",
+      "price": 1365.89,
+      "day_change_pct": -1.25,
+      "v5": 312527,
+      "previous_v5": 148602,
+      "high15": 1372.02,
+      "stop_level": 1361.16,
       "breakout": false,
-      "volume_stop": true
+      "volume_stop": false
     }
   },
   "signals": {
     "全志科技": {
-      "kind": "stop_watch",
-      "level": 27.44,
-      "time": "2026-12-04T10:49:00+08:00"
+      "kind": null,
+      "level": null,
+      "time": "2026-12-04T14:46:00+08:00"
     },
     "星宸科技": {
-      "kind": "stop_watch",
-      "level": 92.29,
-      "time": "2026-12-04T10:49:00+08:00"
+      "kind": null,
+      "level": null,
+      "time": "2026-12-04T14:46:00+08:00"
     },
     "恒玄科技": {
       "kind": null,
       "level": null,
-      "time": "2026-12-04T10:49:00+08:00"
+      "time": "2026-12-04T14:46:00+08:00"
     },
     "瑞芯微": {
-      "kind": "stop_watch",
-      "level": 230.5,
-      "time": "2026-12-04T10:49:00+08:00"
+      "kind": null,
+      "level": null,
+      "time": "2026-12-04T14:46:00+08:00"
     },
     "乐鑫科技": {
       "kind": null,
       "level": null,
-      "time": "2026-12-04T10:49:00+08:00"
+      "time": "2026-12-04T14:46:00+08:00"
     },
     "晶晨股份": {
-      "kind": "stop_watch",
-      "level": 88.77,
-      "time": "2026-12-04T10:49:00+08:00"
+      "kind": null,
+      "level": null,
+      "time": "2026-12-04T14:46:00+08:00"
     },
     "寒武纪": {
       "kind": null,
       "level": null,
-      "time": "2026-12-04T10:49:00+08:00"
+      "time": "2026-12-04T14:46:00+08:00"
     },
     "海光信息": {
-      "kind": "stop_watch",
-      "level": 199.35,
-      "time": "2026-12-04T10:49:00+08:00"
+      "kind": null,
+      "level": null,
+      "time": "2026-12-04T14:46:00+08:00"
     },
     "中芯国际": {
       "kind": null,
       "level": null,
-      "time": "2026-12-04T10:49:00+08:00"
+      "time": "2026-12-04T14:46:00+08:00"
     }
   },
-  "alerts": [
-    "全志科技 · 端侧AI · 缩量止跌观察 10:49，价格 27.63，5分钟成交量 8684 / 前5分钟 14031",
-    "星宸科技 · 端侧AI · 缩量止跌观察 10:49，价格 92.88，5分钟成交量 3405 / 前5分钟 4955",
-    "瑞芯微 · 端侧AI · 缩量止跌观察 10:49，价格 232.17，5分钟成交量 4731 / 前5分钟 7802",
-    "晶晨股份 · 端侧AI · 缩量止跌观察 10:49，价格 89.28，5分钟成交量 162991 / 前5分钟 351674",
-    "海光信息 · 国产算力 · 缩量止跌观察 10:49，价格 201.10，5分钟成交量 543557 / 前5分钟 877685"
-  ]
+  "alerts": []
 }
