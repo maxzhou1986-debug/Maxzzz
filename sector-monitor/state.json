@@ -1,0 +1,175 @@
+{
+  "session": "2026-12-04-930",
+  "updated_at": "2026-12-04T10:28:05.719720+08:00",
+  "stocks": {
+    "全志科技": {
+      "time": "2026-12-04T10:28:00+08:00",
+      "price": 27.83,
+      "day_change_pct": 2.13,
+      "v5": 10903,
+      "previous_v5": 14425,
+      "high15": 28.24,
+      "stop_level": 28.01,
+      "breakout": false,
+      "volume_stop": false
+    },
+    "星宸科技": {
+      "time": "2026-12-04T10:28:00+08:00",
+      "price": 94.53,
+      "day_change_pct": 2.95,
+      "v5": 3417,
+      "previous_v5": 5424,
+      "high15": 96.28,
+      "stop_level": 95.27,
+      "breakout": false,
+      "volume_stop": false
+    },
+    "恒玄科技": {
+      "time": "2026-12-04T10:28:00+08:00",
+      "price": 120.42,
+      "day_change_pct": 2.54,
+      "v5": 244170,
+      "previous_v5": 327027,
+      "high15": 123.0,
+      "stop_level": 121.9,
+      "breakout": false,
+      "volume_stop": false
+    },
+    "瑞芯微": {
+      "time": "2026-12-04T10:28:00+08:00",
+      "price": 234.1,
+      "day_change_pct": 6.41,
+      "v5": 9496,
+      "previous_v5": 25547,
+      "high15": 242.0,
+      "stop_level": 236.68,
+      "breakout": false,
+      "volume_stop": false
+    },
+    "乐鑫科技": {
+      "time": "2026-12-04T10:28:00+08:00",
+      "price": 160.7,
+      "day_change_pct": 1.45,
+      "v5": 227014,
+      "previous_v5": 439341,
+      "high15": 165.65,
+      "stop_level": 161.9,
+      "breakout": false,
+      "volume_stop": false
+    },
+    "晶晨股份": {
+      "time": "2026-12-04T10:28:00+08:00",
+      "price": 89.98,
+      "day_change_pct": 2.48,
+      "v5": 244890,
+      "previous_v5": 243909,
+      "high15": 91.53,
+      "stop_level": 90.5,
+      "breakout": false,
+      "volume_stop": false
+    },
+    "寒武纪": {
+      "time": "2026-12-04T10:28:00+08:00",
+      "price": 1043.5,
+      "day_change_pct": 0.73,
+      "v5": 124648,
+      "previous_v5": 134091,
+      "high15": 1052.0,
+      "stop_level": 1045.73,
+      "breakout": false,
+      "volume_stop": false
+    },
+    "海光信息": {
+      "time": "2026-12-04T10:28:00+08:00",
+      "price": 202.61,
+      "day_change_pct": -0.33,
+      "v5": 371897,
+      "previous_v5": 407931,
+      "high15": 203.02,
+      "stop_level": 202.0,
+      "breakout": false,
+      "volume_stop": false
+    },
+    "中芯国际": {
+      "time": "2026-12-04T10:28:00+08:00",
+      "price": 128.41,
+      "day_change_pct": -1.22,
+      "v5": 1109439,
+      "previous_v5": 1246117,
+      "high15": 129.48,
+      "stop_level": 128.54,
+      "breakout": false,
+      "volume_stop": false
+    },
+    "创业板指": {
+      "time": "2026-12-04T10:28:00+08:00",
+      "price": 2474.72,
+      "day_change_pct": 0.41,
+      "v5": 4513193,
+      "previous_v5": 4080410,
+      "high15": 2487.39,
+      "stop_level": 2478.75,
+      "breakout": false,
+      "volume_stop": false
+    },
+    "科创50": {
+      "time": "2026-12-04T10:28:00+08:00",
+      "price": 1396.63,
+      "day_change_pct": 0.97,
+      "v5": 209389,
+      "previous_v5": 225974,
+      "high15": 1405.47,
+      "stop_level": 1399.56,
+      "breakout": false,
+      "volume_stop": false
+    }
+  },
+  "signals": {
+    "全志科技": {
+      "kind": null,
+      "level": null,
+      "time": "2026-12-04T10:28:00+08:00"
+    },
+    "星宸科技": {
+      "kind": null,
+      "level": null,
+      "time": "2026-12-04T10:28:00+08:00"
+    },
+    "恒玄科技": {
+      "kind": null,
+      "level": null,
+      "time": "2026-12-04T10:28:00+08:00"
+    },
+    "瑞芯微": {
+      "kind": null,
+      "level": null,
+      "time": "2026-12-04T10:28:00+08:00"
+    },
+    "乐鑫科技": {
+      "kind": null,
+      "level": null,
+      "time": "2026-12-04T10:28:00+08:00"
+    },
+    "晶晨股份": {
+      "kind": null,
+      "level": null,
+      "time": "2026-12-04T10:28:00+08:00"
+    },
+    "寒武纪": {
+      "kind": null,
+      "level": null,
+      "time": "2026-12-04T10:28:00+08:00"
+    },
+    "海光信息": {
+      "kind": null,
+      "level": null,
+      "time": "2026-12-04T10:28:00+08:00"
+    },
+    "中芯国际": {
+      "kind": null,
+      "level": null,
+      "time": "2026-12-04T10:28:00+08:00"
+    }
+  },
+  "alerts": []
+}
