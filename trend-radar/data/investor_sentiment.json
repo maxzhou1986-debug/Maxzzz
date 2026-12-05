@@ -1,72 +1,57 @@
 {
-  "updatedAt": "2026-12-04T22:46:49.772707+00:00",
+  "updatedAt": "2026-12-05T03:53:40.006952+00:00",
   "source": "雪球AI公开热股1小时热度",
   "method": "个股热度/全榜最高热度归一化；板块取代表股最高值",
   "stocks": {
     "NVDA": {
-      "rawHeat": 8766.0,
+      "rawHeat": 7552.0,
       "score": 100
     },
     "ANT": {
-      "rawHeat": 4192.0,
-      "score": 47.8
-    },
-    "SNDK": {
-      "rawHeat": 2460.0,
-      "score": 28.1
-    },
-    "SKHY": {
-      "rawHeat": 1820.0,
-      "score": 20.8
-    },
-    "MU": {
-      "rawHeat": 1430.0,
-      "score": 16.3
-    },
-    "ORCL": {
-      "rawHeat": 1335.0,
-      "score": 15.2
+      "rawHeat": 3207.0,
+      "score": 42.5
     },
     "SZ300308": {
-      "rawHeat": 918.0,
-      "score": 10.5
+      "rawHeat": 2167.0,
+      "score": 28.7
     },
-    "AMD": {
-      "rawHeat": 825.0,
-      "score": 9.4
+    "SH601899": {
+      "rawHeat": 1726.0,
+      "score": 22.9
+    },
+    "SNDK": {
+      "rawHeat": 1378.0,
+      "score": 18.2
+    },
+    "SH600410": {
+      "rawHeat": 1248.0,
+      "score": 16.5
+    },
+    "SZ300750": {
+      "rawHeat": 1196.0,
+      "score": 15.8
     }
   },
   "sectors": {
     "CPO": {
-      "score": 10.5,
-      "heatChange1d": -89.5,
-      "heatChange3d": -67.8,
+      "score": 28.7,
+      "heatChange1d": 18.2,
+      "heatChange3d": -71.3,
       "sampleCount": 1,
-      "rawMaxHeat": 918.0,
+      "rawMaxHeat": 2167.0,
       "matchedCodes": [
         "SZ300308"
       ]
     },
-    "HBM / 存储": {
-      "score": 20.8,
-      "heatChange1d": -20.1,
-      "heatChange3d": -45.3,
-      "sampleCount": 2,
-      "rawMaxHeat": 1820.0,
-      "matchedCodes": [
-        "MU",
-        "SKHY"
-      ]
-    },
+    "HBM / 存储": null,
     "AI芯片": {
       "score": 100,
-      "heatChange1d": 3.0,
-      "heatChange3d": 0,
-      "sampleCount": 2,
-      "rawMaxHeat": 8766.0,
+      "heatChange1d": 0,
+      "heatChange3d": 32.4,
+      "sampleCount": 1,
+      "rawMaxHeat": 7552.0,
       "matchedCodes": [
-        "NVDA",
-        "AMD"
+        "NVDA"
       ]
     },
     "AI网络": null,
