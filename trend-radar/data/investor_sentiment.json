@@ -1,64 +1,50 @@
 {
-  "updatedAt": "2026-12-07T21:03:32.563857+00:00",
+  "updatedAt": "2026-12-08T07:04:11.310505+00:00",
   "source": "雪球AI公开热股1小时热度",
   "method": "个股热度/全榜最高热度归一化；板块取代表股最高值",
   "stocks": {
-    "NVDA": {
-      "rawHeat": 6213.0,
+    "SZ002261": {
+      "rawHeat": 9393.0,
       "score": 100
     },
-    "TSLA": {
-      "rawHeat": 2476.0,
-      "score": 39.9
+    "SZ300308": {
+      "rawHeat": 9107.0,
+      "score": 97.0
     },
-    "SNDK": {
-      "rawHeat": 1780.0,
-      "score": 28.6
+    "SH600410": {
+      "rawHeat": 8493.0,
+      "score": 90.4
     },
-    "ANT": {
-      "rawHeat": 1527.0,
-      "score": 24.6
+    "SZ000158": {
+      "rawHeat": 7430.0,
+      "score": 79.1
     },
-    "MU": {
-      "rawHeat": 1326.0,
-      "score": 21.3
+    "SH600900": {
+      "rawHeat": 7367.0,
+      "score": 78.4
     },
-    "META": {
-      "rawHeat": 1035.0,
-      "score": 16.7
+    "SZ002268": {
+      "rawHeat": 6830.0,
+      "score": 72.7
     },
-    "SPCX": {
-      "rawHeat": 693.0,
-      "score": 11.2
-    },
-    "SKHY": {
-      "rawHeat": 673.0,
-      "score": 10.8
+    "SH603893": {
+      "rawHeat": 6747.0,
+      "score": 71.8
     }
   },
   "sectors": {
-    "CPO": null,
-    "HBM / 存储": {
-      "score": 21.3,
-      "heatChange1d": 0.5,
-      "heatChange3d": -5.0,
-      "sampleCount": 2,
-      "rawMaxHeat": 1326.0,
-      "matchedCodes": [
-        "MU",
-        "SKHY"
-      ]
-    },
-    "AI芯片": {
-      "score": 100,
-      "heatChange1d": 5.7,
-      "heatChange3d": 0,
+    "CPO": {
+      "score": 97.0,
+      "heatChange1d": 68.3,
+      "heatChange3d": -3.0,
       "sampleCount": 1,
-      "rawMaxHeat": 6213.0,
+      "rawMaxHeat": 9107.0,
       "matchedCodes": [
-        "NVDA"
+        "SZ300308"
       ]
     },
+    "HBM / 存储": null,
+    "AI芯片": null,
     "AI网络": null,
     "AI基建": null
   }
