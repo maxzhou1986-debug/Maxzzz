@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:32:35.409793+00:00",
+  "updatedAt": "2026-12-11T00:35:41.893095+00:00",
   "method": "基本面硬过滤 → MA20/60趋势 + 5/20日动量加速 + 量能 + MA20位置；优先静默转强，惩罚高乖离",
   "stocks": [
     {
@@ -21,12 +21,6 @@
       "distMA20": 3.2
     },
     {
-      "symbol": "LMT",
-      "score": 83.4,
-      "stage": "静默转强",
-      "distMA20": 3.7
-    },
-    {
       "symbol": "600276.SS",
       "score": 81.8,
       "stage": "静默转强",
@@ -39,40 +33,10 @@
       "distMA20": 5.5
     },
     {
-      "symbol": "CSCO",
-      "score": 79.4,
-      "stage": "高乖离",
-      "distMA20": 19.3
-    },
-    {
-      "symbol": "GE",
-      "score": 79.2,
-      "stage": "静默转强",
-      "distMA20": 5.0
-    },
-    {
       "symbol": "600031.SS",
       "score": 78.3,
       "stage": "静默转强",
       "distMA20": 0.1
-    },
-    {
-      "symbol": "RTX",
-      "score": 77.6,
-      "stage": "静默转强",
-      "distMA20": 3.2
-    },
-    {
-      "symbol": "LLY",
-      "score": 76.4,
-      "stage": "静默转强",
-      "distMA20": 0.4
-    },
-    {
-      "symbol": "VRTX",
-      "score": 75.5,
-      "stage": "静默转强",
-      "distMA20": 0.6
     },
     {
       "symbol": "600309.SS",
@@ -87,10 +51,22 @@
       "distMA20": 0.6
     },
     {
-      "symbol": "CRWD",
-      "score": 69.6,
+      "symbol": "LMT",
+      "score": 73.4,
       "stage": "静默转强",
-      "distMA20": 5.3
+      "distMA20": 3.1
+    },
+    {
+      "symbol": "RTX",
+      "score": 73.2,
+      "stage": "静默转强",
+      "distMA20": 2.7
+    },
+    {
+      "symbol": "GE",
+      "score": 72.9,
+      "stage": "静默转强",
+      "distMA20": 1.8
     },
     {
       "symbol": "688981.SS",
@@ -99,10 +75,16 @@
       "distMA20": 2.2
     },
     {
+      "symbol": "CSCO",
+      "score": 60.5,
+      "stage": "高乖离",
+      "distMA20": 14.0
+    },
+    {
       "symbol": "1177.HK",
-      "score": 57.1,
+      "score": 59.1,
       "stage": "强趋势",
-      "distMA20": 6.1
+      "distMA20": 6.2
     },
     {
       "symbol": "000002.SZ",
@@ -111,40 +93,22 @@
       "distMA20": 7.7
     },
     {
-      "symbol": "PLTR",
-      "score": 54.1,
-      "stage": "强趋势",
-      "distMA20": 11.4
-    },
-    {
-      "symbol": "ANET",
-      "score": 52.5,
-      "stage": "静默转强",
-      "distMA20": 3.6
-    },
-    {
       "symbol": "9999.HK",
-      "score": 46.6,
+      "score": 45.6,
       "stage": "静默转强",
-      "distMA20": 1.0
+      "distMA20": 0.5
     },
     {
       "symbol": "3690.HK",
-      "score": 43.6,
+      "score": 42.4,
       "stage": "静默转强",
-      "distMA20": 1.9
+      "distMA20": 1.4
     },
     {
-      "symbol": "0700.HK",
-      "score": 37.4,
+      "symbol": "META",
+      "score": 38.4,
       "stage": "静默转强",
-      "distMA20": 0.2
-    },
-    {
-      "symbol": "SCCO",
-      "score": 37.1,
-      "stage": "静默转强",
-      "distMA20": 1.2
+      "distMA20": 3.9
     }
   ]
 }
