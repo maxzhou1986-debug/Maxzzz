@@ -1,0 +1,21 @@
+name: HiThink A-share connection
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tools/hithink_snapshot.py', '.github/workflows/hithink.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify A-share snapshot without publishing data
+        env:
+          HITHINK_FINANCE_API_KEY: ${{ secrets.HITHINK_FINANCE_API_KEY }}
+        run: python3 -I tools/hithink_snapshot.py --check
