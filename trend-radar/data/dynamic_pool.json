@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-16T15:55:13.424760+00:00",
+  "updatedAt": "2026-12-16T22:49:01.534754+00:00",
   "method": "基本面硬过滤 → MA20/60趋势 + 5/20日动量加速 + 量能 + MA20位置；优先静默转强，惩罚高乖离",
   "stocks": [
     {
       "symbol": "AVGO",
-      "score": 95.2,
+      "score": 98.0,
       "stage": "强趋势",
-      "distMA20": 9.1
+      "distMA20": 9.8
     },
     {
       "symbol": "300124.SZ",
@@ -27,6 +27,18 @@
       "distMA20": 6.7
     },
     {
+      "symbol": "META",
+      "score": 72.7,
+      "stage": "强趋势",
+      "distMA20": 7.0
+    },
+    {
+      "symbol": "ANET",
+      "score": 72.0,
+      "stage": "强趋势",
+      "distMA20": 8.8
+    },
+    {
       "symbol": "600519.SS",
       "score": 71.5,
       "stage": "静默转强",
@@ -39,22 +51,16 @@
       "distMA20": 4.0
     },
     {
+      "symbol": "COHR",
+      "score": 70.5,
+      "stage": "强趋势",
+      "distMA20": 10.3
+    },
+    {
       "symbol": "001979.SZ",
       "score": 70.0,
       "stage": "静默转强",
       "distMA20": 2.6
-    },
-    {
-      "symbol": "META",
-      "score": 65.5,
-      "stage": "静默转强",
-      "distMA20": 5.5
-    },
-    {
-      "symbol": "COHR",
-      "score": 62.3,
-      "stage": "强趋势",
-      "distMA20": 6.9
     },
     {
       "symbol": "600309.SS",
@@ -63,16 +69,16 @@
       "distMA20": 1.0
     },
     {
-      "symbol": "ANET",
-      "score": 57.5,
-      "stage": "静默转强",
-      "distMA20": 5.3
-    },
-    {
       "symbol": "300308.SZ",
       "score": 55.9,
       "stage": "静默转强",
       "distMA20": 1.4
+    },
+    {
+      "symbol": "CEG",
+      "score": 54.4,
+      "stage": "静默转强",
+      "distMA20": 2.8
     },
     {
       "symbol": "300502.SZ",
@@ -87,16 +93,22 @@
       "distMA20": 3.5
     },
     {
-      "symbol": "CEG",
-      "score": 43.9,
+      "symbol": "GEV",
+      "score": 43.0,
       "stage": "静默转强",
-      "distMA20": 0.9
+      "distMA20": 2.6
     },
     {
-      "symbol": "CSCO",
-      "score": 41.1,
-      "stage": "强趋势",
-      "distMA20": 11.4
+      "symbol": "AMD",
+      "score": 42.0,
+      "stage": "静默转强",
+      "distMA20": 3.0
+    },
+    {
+      "symbol": "PLTR",
+      "score": 41.9,
+      "stage": "静默转强",
+      "distMA20": 6.0
     },
     {
       "symbol": "1024.HK",
