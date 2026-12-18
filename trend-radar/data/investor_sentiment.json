@@ -1,37 +1,37 @@
 {
-  "updatedAt": "2026-12-18T08:45:15.679777+00:00",
+  "updatedAt": "2026-12-18T15:25:27.226901+00:00",
   "source": "雪球AI公开热股1小时热度",
   "method": "个股热度/全榜最高热度归一化；板块取代表股最高值",
   "stocks": {
-    "SH600519": {
-      "rawHeat": 7415.0,
+    "TSLA": {
+      "rawHeat": 6081.0,
       "score": 100
     },
-    "SZ300308": {
-      "rawHeat": 4966.0,
-      "score": 67.0
+    "SKHY": {
+      "rawHeat": 5231.0,
+      "score": 86.0
     },
-    "SZ002242": {
-      "rawHeat": 3470.0,
-      "score": 46.8
+    "SH605255": {
+      "rawHeat": 5096.0,
+      "score": 83.8
     },
-    "SH603259": {
-      "rawHeat": 2982.0,
-      "score": 40.2
+    "MRNA": {
+      "rawHeat": 4806.0,
+      "score": 79.0
     }
   },
   "sectors": {
-    "CPO": {
-      "score": 67.0,
-      "heatChange1d": 57.0,
-      "heatChange3d": 53.2,
+    "CPO": null,
+    "HBM / 存储": {
+      "score": 86.0,
+      "heatChange1d": 7.7,
+      "heatChange3d": 64.9,
       "sampleCount": 1,
-      "rawMaxHeat": 4966.0,
+      "rawMaxHeat": 5231.0,
       "matchedCodes": [
-        "SZ300308"
+        "SKHY"
       ]
     },
-    "HBM / 存储": null,
     "AI芯片": null,
     "AI网络": null,
     "AI基建": null
