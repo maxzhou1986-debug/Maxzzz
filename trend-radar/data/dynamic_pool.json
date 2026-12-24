@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T21:14:39.198150+00:00",
+  "updatedAt": "2026-12-24T01:34:43.810088+00:00",
   "method": "基本面硬过滤 → MA20/60趋势 + 5/20日动量加速 + 量能 + MA20位置；优先静默转强，惩罚高乖离",
   "stocks": [
     {
@@ -16,13 +16,13 @@
     },
     {
       "symbol": "LMT",
-      "score": 103.5,
+      "score": 103.6,
       "stage": "静默转强",
       "distMA20": 2.0
     },
     {
       "symbol": "RTX",
-      "score": 102.7,
+      "score": 102.8,
       "stage": "静默转强",
       "distMA20": 3.3
     },
@@ -46,7 +46,7 @@
     },
     {
       "symbol": "1177.HK",
-      "score": 86.9,
+      "score": 87.0,
       "stage": "静默转强",
       "distMA20": 5.0
     },
@@ -58,7 +58,7 @@
     },
     {
       "symbol": "PLTR",
-      "score": 84.9,
+      "score": 85.0,
       "stage": "高乖离",
       "distMA20": 12.5
     },
@@ -100,15 +100,9 @@
     },
     {
       "symbol": "AVGO",
-      "score": 79.4,
+      "score": 79.6,
       "stage": "高乖离",
       "distMA20": 15.5
-    },
-    {
-      "symbol": "2269.HK",
-      "score": 79.3,
-      "stage": "强趋势",
-      "distMA20": 9.6
     },
     {
       "symbol": "600519.SS",
@@ -123,6 +117,12 @@
       "distMA20": 14.0
     },
     {
+      "symbol": "2269.HK",
+      "score": 72.1,
+      "stage": "强趋势",
+      "distMA20": 6.1
+    },
+    {
       "symbol": "300124.SZ",
       "score": 71.2,
       "stage": "静默转强",
@@ -135,16 +135,16 @@
       "distMA20": 3.7
     },
     {
-      "symbol": "2382.HK",
-      "score": 69.0,
-      "stage": "静默转强",
-      "distMA20": 0.4
-    },
-    {
       "symbol": "600048.SS",
       "score": 67.5,
       "stage": "静默转强",
       "distMA20": 2.6
+    },
+    {
+      "symbol": "COP",
+      "score": 66.6,
+      "stage": "静默转强",
+      "distMA20": 1.4
     }
   ]
 }
