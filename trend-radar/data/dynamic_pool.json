@@ -1,30 +1,36 @@
 {
-  "updatedAt": "2026-12-24T15:08:26.995635+00:00",
+  "updatedAt": "2026-12-24T20:35:29.109644+00:00",
   "method": "基本面硬过滤 → MA20/60趋势 + 5/20日动量加速 + 量能 + MA20位置；优先静默转强，惩罚高乖离",
   "stocks": [
     {
       "symbol": "RTX",
-      "score": 102.4,
+      "score": 104.7,
       "stage": "静默转强",
-      "distMA20": 3.5
+      "distMA20": 3.9
     },
     {
       "symbol": "LMT",
-      "score": 100.7,
+      "score": 103.2,
       "stage": "静默转强",
-      "distMA20": 2.0
+      "distMA20": 2.5
+    },
+    {
+      "symbol": "WMT",
+      "score": 100.3,
+      "stage": "静默转强",
+      "distMA20": 0.0
     },
     {
       "symbol": "GE",
-      "score": 96.7,
+      "score": 98.3,
       "stage": "强趋势",
-      "distMA20": 6.1
+      "distMA20": 6.3
     },
     {
-      "symbol": "CRWD",
-      "score": 88.3,
-      "stage": "强趋势",
-      "distMA20": 6.6
+      "symbol": "AMZN",
+      "score": 88.1,
+      "stage": "静默转强",
+      "distMA20": 5.6
     },
     {
       "symbol": "601088.SS",
@@ -33,10 +39,10 @@
       "distMA20": 2.2
     },
     {
-      "symbol": "AMZN",
-      "score": 86.6,
-      "stage": "静默转强",
-      "distMA20": 5.4
+      "symbol": "CRWD",
+      "score": 87.0,
+      "stage": "强趋势",
+      "distMA20": 6.1
     },
     {
       "symbol": "300124.SZ",
@@ -52,21 +58,21 @@
     },
     {
       "symbol": "PLTR",
-      "score": 81.6,
+      "score": 81.8,
       "stage": "强趋势",
-      "distMA20": 11.5
+      "distMA20": 11.3
+    },
+    {
+      "symbol": "VST",
+      "score": 81.7,
+      "stage": "强趋势",
+      "distMA20": 10.7
     },
     {
       "symbol": "1177.HK",
       "score": 81.5,
       "stage": "静默转强",
       "distMA20": 3.6
-    },
-    {
-      "symbol": "VST",
-      "score": 80.7,
-      "stage": "强趋势",
-      "distMA20": 10.4
     },
     {
       "symbol": "600036.SS",
@@ -106,9 +112,9 @@
     },
     {
       "symbol": "META",
-      "score": 72.5,
+      "score": 71.7,
       "stage": "强趋势",
-      "distMA20": 10.0
+      "distMA20": 9.6
     },
     {
       "symbol": "2269.HK",
@@ -124,13 +130,13 @@
     },
     {
       "symbol": "CSCO",
-      "score": 62.9,
+      "score": 63.6,
       "stage": "高乖离",
-      "distMA20": 14.0
+      "distMA20": 13.9
     },
     {
       "symbol": "CEG",
-      "score": 62.5,
+      "score": 63.1,
       "stage": "强趋势",
       "distMA20": 10.4
     },
@@ -139,12 +145,6 @@
       "score": 59.8,
       "stage": "静默转强",
       "distMA20": 1.0
-    },
-    {
-      "symbol": "COP",
-      "score": 58.6,
-      "stage": "静默转强",
-      "distMA20": 2.4
     }
   ]
 }
