@@ -1,68 +1,68 @@
 {
-  "updatedAt": "2026-12-24T20:36:03.506275+00:00",
+  "updatedAt": "2026-12-25T00:39:09.982438+00:00",
   "source": "雪球AI公开热股1小时热度",
   "method": "个股热度/全榜最高热度归一化；板块取代表股最高值",
   "stocks": {
     "ANT": {
-      "rawHeat": 1553.0,
+      "rawHeat": 6726.0,
       "score": 100
     },
     "NVDA": {
-      "rawHeat": 1376.0,
-      "score": 88.6
+      "rawHeat": 5977.0,
+      "score": 88.9
     },
-    "SZ002472": {
-      "rawHeat": 433.0,
-      "score": 27.9
+    "SH603667": {
+      "rawHeat": 2914.0,
+      "score": 43.3
     },
-    "MU": {
-      "rawHeat": 401.0,
-      "score": 25.8
+    "SH688017": {
+      "rawHeat": 2861.0,
+      "score": 42.5
     },
     "SZ300308": {
-      "rawHeat": 364.0,
-      "score": 23.4
+      "rawHeat": 2048.0,
+      "score": 30.4
     },
-    "SNDK": {
-      "rawHeat": 338.0,
-      "score": 21.8
+    "SZ002472": {
+      "rawHeat": 2044.0,
+      "score": 30.4
+    },
+    "MU": {
+      "rawHeat": 1636.0,
+      "score": 24.3
     },
     "SZ002242": {
-      "rawHeat": 311.0,
-      "score": 20.0
-    },
-    "KWEB": {
-      "rawHeat": 279.0,
-      "score": 18.0
+      "rawHeat": 1425.0,
+      "score": 21.2
     }
   },
   "sectors": {
     "CPO": {
-      "score": 23.4,
-      "heatChange1d": -73.5,
-      "heatChange3d": 2.3,
+      "score": 30.4,
+      "heatChange1d": 7.0,
+      "heatChange3d": -69.6,
       "sampleCount": 1,
-      "rawMaxHeat": 364.0,
+      "rawMaxHeat": 2048.0,
       "matchedCodes": [
         "SZ300308"
       ]
     },
     "HBM / 存储": {
-      "score": 25.8,
-      "heatChange1d": 4.6,
-      "heatChange3d": -2.0,
+      "score": 24.3,
+      "heatChange1d": -1.5,
+      "heatChange3d": -67.6,
       "sampleCount": 1,
-      "rawMaxHeat": 401.0,
+      "rawMaxHeat": 1636.0,
       "matchedCodes": [
         "MU"
       ]
     },
     "AI芯片": {
-      "score": 88.6,
-      "heatChange1d": -11.4,
-      "heatChange3d": -11.4,
+      "score": 88.9,
+      "heatChange1d": 0.3,
+      "heatChange3d": 8.7,
       "sampleCount": 1,
-      "rawMaxHeat": 1376.0,
+      "rawMaxHeat": 5977.0,
       "matchedCodes": [
         "NVDA"
       ]
