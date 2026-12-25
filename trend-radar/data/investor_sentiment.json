@@ -1,72 +1,46 @@
 {
-  "updatedAt": "2026-12-25T00:39:09.982438+00:00",
+  "updatedAt": "2026-12-25T06:55:33.212570+00:00",
   "source": "雪球AI公开热股1小时热度",
   "method": "个股热度/全榜最高热度归一化；板块取代表股最高值",
   "stocks": {
-    "ANT": {
-      "rawHeat": 6726.0,
+    "SH603893": {
+      "rawHeat": 7215.0,
       "score": 100
     },
-    "NVDA": {
-      "rawHeat": 5977.0,
-      "score": 88.9
+    "SZ002384": {
+      "rawHeat": 7064.0,
+      "score": 97.9
     },
-    "SH603667": {
-      "rawHeat": 2914.0,
-      "score": 43.3
+    "SH601398": {
+      "rawHeat": 6613.0,
+      "score": 91.7
     },
-    "SH688017": {
-      "rawHeat": 2861.0,
-      "score": 42.5
+    "SZ000568": {
+      "rawHeat": 6139.0,
+      "score": 85.1
     },
-    "SZ300308": {
-      "rawHeat": 2048.0,
-      "score": 30.4
+    "SZ000158": {
+      "rawHeat": 5670.0,
+      "score": 78.6
     },
-    "SZ002472": {
-      "rawHeat": 2044.0,
-      "score": 30.4
-    },
-    "MU": {
-      "rawHeat": 1636.0,
-      "score": 24.3
-    },
-    "SZ002242": {
-      "rawHeat": 1425.0,
-      "score": 21.2
+    "SZ300502": {
+      "rawHeat": 5621.0,
+      "score": 77.9
     }
   },
   "sectors": {
     "CPO": {
-      "score": 30.4,
-      "heatChange1d": 7.0,
-      "heatChange3d": -69.6,
+      "score": 77.9,
+      "heatChange1d": 47.5,
+      "heatChange3d": -19.0,
       "sampleCount": 1,
-      "rawMaxHeat": 2048.0,
+      "rawMaxHeat": 5621.0,
       "matchedCodes": [
-        "SZ300308"
+        "SZ300502"
       ]
     },
-    "HBM / 存储": {
-      "score": 24.3,
-      "heatChange1d": -1.5,
-      "heatChange3d": -67.6,
-      "sampleCount": 1,
-      "rawMaxHeat": 1636.0,
-      "matchedCodes": [
-        "MU"
-      ]
-    },
-    "AI芯片": {
-      "score": 88.9,
-      "heatChange1d": 0.3,
-      "heatChange3d": 8.7,
-      "sampleCount": 1,
-      "rawMaxHeat": 5977.0,
-      "matchedCodes": [
-        "NVDA"
-      ]
-    },
+    "HBM / 存储": null,
+    "AI芯片": null,
     "AI网络": null,
     "AI基建": null
   }
