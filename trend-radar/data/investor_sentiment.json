@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-25T19:57:54.457095+00:00",
+  "updatedAt": "2026-12-25T23:53:00.630677+00:00",
   "source": "雪球AI公开热股1小时热度",
   "method": "个股热度/全榜最高热度归一化；板块取代表股最高值",
   "stocks": {
     "SZ300308": {
-      "rawHeat": 603.0,
+      "rawHeat": 1959.0,
       "score": 100
     },
     "SZ002384": {
-      "rawHeat": 428.0,
-      "score": 71.0
+      "rawHeat": 1404.0,
+      "score": 71.7
+    },
+    "SH688825": {
+      "rawHeat": 1124.0,
+      "score": 57.4
     },
     "SZ000002": {
-      "rawHeat": 276.0,
-      "score": 45.8
+      "rawHeat": 969.0,
+      "score": 49.5
     },
     "ANT": {
-      "rawHeat": 261.0,
-      "score": 43.3
+      "rawHeat": 788.0,
+      "score": 40.2
     },
     "SZ300476": {
-      "rawHeat": 256.0,
-      "score": 42.5
+      "rawHeat": 758.0,
+      "score": 38.7
     },
-    "SH603893": {
-      "rawHeat": 229.0,
-      "score": 38.0
+    "SZ002432": {
+      "rawHeat": 734.0,
+      "score": 37.5
     },
     "SH600606": {
-      "rawHeat": 185.0,
-      "score": 30.7
-    },
-    "SZ002268": {
-      "rawHeat": 183.0,
-      "score": 30.3
+      "rawHeat": 646.0,
+      "score": 33.0
     }
   },
   "sectors": {
     "CPO": {
       "score": 100,
       "heatChange1d": 0,
-      "heatChange3d": 69.6,
+      "heatChange3d": 22.1,
       "sampleCount": 1,
-      "rawMaxHeat": 603.0,
+      "rawMaxHeat": 1959.0,
       "matchedCodes": [
         "SZ300308"
       ]
