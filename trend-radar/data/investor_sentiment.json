@@ -1,49 +1,55 @@
 {
-  "updatedAt": "2026-12-26T03:27:03.447814+00:00",
+  "updatedAt": "2026-12-28T16:20:58.878942+00:00",
   "source": "雪球AI公开热股1小时热度",
   "method": "个股热度/全榜最高热度归一化；板块取代表股最高值",
   "stocks": {
-    "SZ000002": {
-      "rawHeat": 2727.0,
+    "ANT": {
+      "rawHeat": 9649.0,
       "score": 100
     },
+    "SNDK": {
+      "rawHeat": 7159.0,
+      "score": 74.2
+    },
+    "MU": {
+      "rawHeat": 5841.0,
+      "score": 60.5
+    },
+    "SZ000002": {
+      "rawHeat": 3779.0,
+      "score": 39.2
+    },
     "SZ300308": {
-      "rawHeat": 2174.0,
-      "score": 79.7
+      "rawHeat": 3466.0,
+      "score": 35.9
     },
-    "SZ300454": {
-      "rawHeat": 1362.0,
-      "score": 49.9
-    },
-    "SZ002432": {
-      "rawHeat": 1185.0,
-      "score": 43.5
-    },
-    "SZ002384": {
-      "rawHeat": 886.0,
-      "score": 32.5
-    },
-    "SH688825": {
-      "rawHeat": 855.0,
-      "score": 31.4
-    },
-    "SZ002268": {
-      "rawHeat": 804.0,
-      "score": 29.5
+    "SKHY": {
+      "rawHeat": 3275.0,
+      "score": 33.9
     }
   },
   "sectors": {
     "CPO": {
-      "score": 79.7,
-      "heatChange1d": -20.3,
-      "heatChange3d": -20.3,
+      "score": 35.9,
+      "heatChange1d": -43.8,
+      "heatChange3d": -64.1,
       "sampleCount": 1,
-      "rawMaxHeat": 2174.0,
+      "rawMaxHeat": 3466.0,
       "matchedCodes": [
         "SZ300308"
       ]
     },
-    "HBM / 存储": null,
+    "HBM / 存储": {
+      "score": 60.5,
+      "heatChange1d": 36.2,
+      "heatChange3d": 39.3,
+      "sampleCount": 2,
+      "rawMaxHeat": 5841.0,
+      "matchedCodes": [
+        "MU",
+        "SKHY"
+      ]
+    },
     "AI芯片": null,
     "AI网络": null,
     "AI基建": null
