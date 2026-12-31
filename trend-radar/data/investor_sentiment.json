@@ -1,59 +1,68 @@
 {
-  "updatedAt": "2026-12-31T18:07:45.324699+00:00",
+  "updatedAt": "2026-12-31T23:28:17.131061+00:00",
   "source": "雪球AI公开热股1小时热度",
   "method": "个股热度/全榜最高热度归一化；板块取代表股最高值",
   "stocks": {
     "ANT": {
-      "rawHeat": 5681.0,
+      "rawHeat": 2544.0,
       "score": 100
     },
     "NVDA": {
-      "rawHeat": 3660.0,
-      "score": 64.4
-    },
-    "MU": {
-      "rawHeat": 1580.0,
-      "score": 27.8
+      "rawHeat": 1958.0,
+      "score": 77.0
     },
     "SH600567": {
-      "rawHeat": 1510.0,
-      "score": 26.6
+      "rawHeat": 1141.0,
+      "score": 44.9
     },
     "SH601899": {
-      "rawHeat": 1068.0,
-      "score": 18.8
+      "rawHeat": 1004.0,
+      "score": 39.5
     },
-    "SZ000002": {
-      "rawHeat": 1010.0,
-      "score": 17.8
-    },
-    "SZ300454": {
-      "rawHeat": 815.0,
-      "score": 14.3
+    "MU": {
+      "rawHeat": 913.0,
+      "score": 35.9
     },
     "TSLA": {
-      "rawHeat": 797.0,
-      "score": 14.0
+      "rawHeat": 750.0,
+      "score": 29.5
+    },
+    "SZ300454": {
+      "rawHeat": 678.0,
+      "score": 26.7
+    },
+    "SZ300308": {
+      "rawHeat": 578.0,
+      "score": 22.7
     }
   },
   "sectors": {
-    "CPO": null,
-    "HBM / 存储": {
-      "score": 27.8,
-      "heatChange1d": 2.8,
-      "heatChange3d": -63.0,
+    "CPO": {
+      "score": 22.7,
+      "heatChange1d": -24.7,
+      "heatChange3d": -44.5,
       "sampleCount": 1,
-      "rawMaxHeat": 1580.0,
+      "rawMaxHeat": 578.0,
+      "matchedCodes": [
+        "SZ300308"
+      ]
+    },
+    "HBM / 存储": {
+      "score": 35.9,
+      "heatChange1d": 8.1,
+      "heatChange3d": -23.6,
+      "sampleCount": 1,
+      "rawMaxHeat": 913.0,
       "matchedCodes": [
         "MU"
       ]
     },
     "AI芯片": {
-      "score": 64.4,
-      "heatChange1d": -35.6,
-      "heatChange3d": -35.6,
+      "score": 77.0,
+      "heatChange1d": 12.6,
+      "heatChange3d": -23.0,
       "sampleCount": 1,
-      "rawMaxHeat": 3660.0,
+      "rawMaxHeat": 1958.0,
       "matchedCodes": [
         "NVDA"
       ]
