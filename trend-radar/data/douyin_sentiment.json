@@ -1,456 +1,456 @@
 {
-  "updatedAt": "2026-12-31T10:40:14.965237+00:00",
-  "generatedAt": "2026-12-31T10:40:15.014660+00:00",
+  "updatedAt": "2026-12-31T18:07:55.187946+00:00",
+  "generatedAt": "2026-12-31T18:07:55.247239+00:00",
   "sourceStale": false,
   "source": "东方财富A/H个股人气榜 JSON",
   "scope": "A/H跨行业龙头个股；宽榜匹配，未返回则待接，不伪造0",
   "stocks": {
-    "SZ300394": {
-      "name": "天孚通信",
-      "market": "A股",
-      "rank": 152,
-      "score": 39.8,
-      "source": "东方财富个股最新人气排名"
-    },
     "SZ000977": {
       "name": "浪潮信息",
       "market": "A股",
-      "rank": 160,
-      "score": 38.6,
+      "rank": 173,
+      "score": 36.8,
+      "source": "东方财富个股最新人气排名"
+    },
+    "SZ300394": {
+      "name": "天孚通信",
+      "market": "A股",
+      "rank": 226,
+      "score": 30.8,
       "source": "东方财富个股最新人气排名"
     },
     "SZ300502": {
       "name": "新易盛",
       "market": "A股",
-      "rank": 65,
-      "score": 61.0,
-      "source": "东方财富个股最新人气排名"
-    },
-    "SZ300274": {
-      "name": "阳光电源",
-      "market": "A股",
-      "rank": 366,
-      "score": 21.5,
+      "rank": 86,
+      "score": 54.1,
       "source": "东方财富个股最新人气排名"
     },
     "SZ300308": {
       "name": "中际旭创",
       "market": "A股",
-      "rank": 41,
-      "score": 71.4,
+      "rank": 63,
+      "score": 61.7,
       "source": "东方财富个股最新人气排名"
     },
     "SH600519": {
       "name": "贵州茅台",
       "market": "A股",
-      "rank": 84,
-      "score": 54.6,
-      "source": "东方财富个股最新人气排名"
-    },
-    "SH601899": {
-      "name": "紫金矿业",
-      "market": "A股",
-      "rank": 12,
-      "score": 90.1,
-      "source": "东方财富个股最新人气排名"
-    },
-    "SH603993": {
-      "name": "洛阳钼业",
-      "market": "A股",
-      "rank": 7,
-      "score": 94.3,
-      "source": "东方财富个股最新人气排名"
-    },
-    "SZ300750": {
-      "name": "宁德时代",
-      "market": "A股",
-      "rank": 88,
-      "score": 53.5,
+      "rank": 65,
+      "score": 61.0,
       "source": "东方财富个股最新人气排名"
     },
     "SH601318": {
       "name": "中国平安",
       "market": "A股",
-      "rank": 276,
-      "score": 26.7,
+      "rank": 298,
+      "score": 25.2,
+      "source": "东方财富个股最新人气排名"
+    },
+    "SH601899": {
+      "name": "紫金矿业",
+      "market": "A股",
+      "rank": 13,
+      "score": 89.3,
+      "source": "东方财富个股最新人气排名"
+    },
+    "SZ300750": {
+      "name": "宁德时代",
+      "market": "A股",
+      "rank": 131,
+      "score": 43.5,
+      "source": "东方财富个股最新人气排名"
+    },
+    "SH603993": {
+      "name": "洛阳钼业",
+      "market": "A股",
+      "rank": 5,
+      "score": 96.2,
+      "source": "东方财富个股最新人气排名"
+    },
+    "SZ300274": {
+      "name": "阳光电源",
+      "market": "A股",
+      "rank": 416,
+      "score": 19.4,
       "source": "东方财富个股最新人气排名"
     },
     "SH600276": {
       "name": "恒瑞医药",
       "market": "A股",
-      "rank": 357,
-      "score": 21.9,
+      "rank": 349,
+      "score": 22.3,
       "source": "东方财富个股最新人气排名"
     },
     "SH600036": {
       "name": "招商银行",
       "market": "A股",
-      "rank": 279,
-      "score": 26.5,
+      "rank": 310,
+      "score": 24.4,
       "source": "东方财富个股最新人气排名"
     },
     "SH601688": {
       "name": "华泰证券",
       "market": "A股",
-      "rank": 926,
-      "score": 9.8,
+      "rank": 1050,
+      "score": 8.7,
       "source": "东方财富个股最新人气排名"
     },
     "SH600309": {
       "name": "万华化学",
       "market": "A股",
-      "rank": 583,
-      "score": 14.7,
+      "rank": 552,
+      "score": 15.4,
       "source": "东方财富个股最新人气排名"
     },
     "SZ002594": {
       "name": "比亚迪",
       "market": "A股",
-      "rank": 175,
-      "score": 36.5,
+      "rank": 191,
+      "score": 34.5,
       "source": "东方财富个股最新人气排名"
     },
     "SZ300124": {
       "name": "汇川技术",
       "market": "A股",
-      "rank": 623,
-      "score": 13.9,
-      "source": "东方财富个股最新人气排名"
-    },
-    "SH601088": {
-      "name": "中国神华",
-      "market": "A股",
-      "rank": 438,
-      "score": 18.6,
+      "rank": 532,
+      "score": 15.8,
       "source": "东方财富个股最新人气排名"
     },
     "SH600031": {
       "name": "三一重工",
       "market": "A股",
-      "rank": 437,
-      "score": 18.7,
+      "rank": 457,
+      "score": 18.0,
       "source": "东方财富个股最新人气排名"
     },
     "SZ002050": {
       "name": "三花智控",
       "market": "A股",
-      "rank": 129,
-      "score": 43.9,
+      "rank": 147,
+      "score": 40.7,
       "source": "东方财富个股最新人气排名"
     },
     "SZ000333": {
       "name": "美的集团",
       "market": "A股",
-      "rank": 370,
-      "score": 21.3,
+      "rank": 351,
+      "score": 22.2,
+      "source": "东方财富个股最新人气排名"
+    },
+    "SH601088": {
+      "name": "中国神华",
+      "market": "A股",
+      "rank": 396,
+      "score": 20.2,
       "source": "东方财富个股最新人气排名"
     },
     "SZ002475": {
       "name": "立讯精密",
       "market": "A股",
-      "rank": 115,
-      "score": 46.7,
+      "rank": 153,
+      "score": 39.7,
       "source": "东方财富个股最新人气排名"
     },
     "SH688981": {
       "name": "中芯国际",
       "market": "A股",
-      "rank": 256,
-      "score": 28.2,
+      "rank": 306,
+      "score": 24.7,
       "source": "东方财富个股最新人气排名"
     },
     "3308.HK": {
       "name": "中际旭创H",
       "market": "港股",
-      "rank": 12,
-      "score": 90.1,
+      "rank": 21,
+      "score": 83.3,
       "source": "东方财富港股最新人气排名"
     }
   },
   "sectors": {
     "AI基建": {
-      "heatPercentile": 21.5,
+      "heatPercentile": 19.4,
       "sourceCount": 1,
       "matches": [
         {
           "name": "阳光电源",
           "market": "A股",
-          "rank": 366,
-          "score": 21.5,
+          "rank": 416,
+          "score": 19.4,
           "source": "东方财富个股最新人气排名"
         }
       ],
-      "score": 21.5,
-      "heatChange1d": 2.3,
-      "heatChange3d": 0.9,
-      "heatChange7d": -2.0
+      "score": 19.4,
+      "heatChange1d": 0.2,
+      "heatChange3d": -1.2,
+      "heatChange7d": -4.1
     },
     "CPO": {
-      "heatPercentile": 71.4,
+      "heatPercentile": 61.7,
       "sourceCount": 1,
       "matches": [
         {
           "name": "天孚通信",
           "market": "A股",
-          "rank": 152,
-          "score": 39.8,
+          "rank": 226,
+          "score": 30.8,
           "source": "东方财富个股最新人气排名"
         },
         {
           "name": "新易盛",
+          "market": "A股",
+          "rank": 86,
+          "score": 54.1,
+          "source": "东方财富个股最新人气排名"
+        },
+        {
+          "name": "中际旭创",
+          "market": "A股",
+          "rank": 63,
+          "score": 61.7,
+          "source": "东方财富个股最新人气排名"
+        }
+      ],
+      "score": 61.7,
+      "heatChange1d": 6.5,
+      "heatChange3d": -4.5,
+      "heatChange7d": 5.8
+    },
+    "HBM / 存储": {
+      "heatPercentile": 36.8,
+      "sourceCount": 1,
+      "matches": [
+        {
+          "name": "浪潮信息",
+          "market": "A股",
+          "rank": 173,
+          "score": 36.8,
+          "source": "东方财富个股最新人气排名"
+        }
+      ],
+      "score": 36.8,
+      "heatChange1d": 14.9,
+      "heatChange3d": 21.2,
+      "heatChange7d": 21.8
+    },
+    "创新药": {
+      "heatPercentile": 22.3,
+      "sourceCount": 1,
+      "matches": [
+        {
+          "name": "恒瑞医药",
+          "market": "A股",
+          "rank": 349,
+          "score": 22.3,
+          "source": "东方财富个股最新人气排名"
+        }
+      ],
+      "score": 22.3,
+      "heatChange1d": -5.1,
+      "heatChange3d": -1.7,
+      "heatChange7d": 1.1
+    },
+    "化工": {
+      "heatPercentile": 15.4,
+      "sourceCount": 1,
+      "matches": [
+        {
+          "name": "万华化学",
+          "market": "A股",
+          "rank": 552,
+          "score": 15.4,
+          "source": "东方财富个股最新人气排名"
+        }
+      ],
+      "score": 15.4,
+      "heatChange1d": -12.2,
+      "heatChange3d": 0.7,
+      "heatChange7d": -3.1
+    },
+    "半导体": {
+      "heatPercentile": 24.7,
+      "sourceCount": 1,
+      "matches": [
+        {
+          "name": "中芯国际",
+          "market": "A股",
+          "rank": 306,
+          "score": 24.7,
+          "source": "东方财富个股最新人气排名"
+        }
+      ],
+      "score": 24.7,
+      "heatChange1d": 3.5,
+      "heatChange3d": -14.8,
+      "heatChange7d": 1.9
+    },
+    "工业": {
+      "heatPercentile": 18.0,
+      "sourceCount": 1,
+      "matches": [
+        {
+          "name": "三一重工",
+          "market": "A股",
+          "rank": 457,
+          "score": 18.0,
+          "source": "东方财富个股最新人气排名"
+        }
+      ],
+      "score": 18.0,
+      "heatChange1d": 3.8,
+      "heatChange3d": -1.4,
+      "heatChange7d": 7.8
+    },
+    "新能源": {
+      "heatPercentile": 43.5,
+      "sourceCount": 1,
+      "matches": [
+        {
+          "name": "宁德时代",
+          "market": "A股",
+          "rank": 131,
+          "score": 43.5,
+          "source": "东方财富个股最新人气排名"
+        },
+        {
+          "name": "比亚迪",
+          "market": "A股",
+          "rank": 191,
+          "score": 34.5,
+          "source": "东方财富个股最新人气排名"
+        }
+      ],
+      "score": 43.5,
+      "heatChange1d": -22.3,
+      "heatChange3d": -8.3,
+      "heatChange7d": 11.6
+    },
+    "有色 / 铜": {
+      "heatPercentile": 96.2,
+      "sourceCount": 1,
+      "matches": [
+        {
+          "name": "紫金矿业",
+          "market": "A股",
+          "rank": 13,
+          "score": 89.3,
+          "source": "东方财富个股最新人气排名"
+        },
+        {
+          "name": "洛阳钼业",
+          "market": "A股",
+          "rank": 5,
+          "score": 96.2,
+          "source": "东方财富个股最新人气排名"
+        }
+      ],
+      "score": 96.2,
+      "heatChange1d": 52.1,
+      "heatChange3d": 62.6,
+      "heatChange7d": 68.0
+    },
+    "机器人": {
+      "heatPercentile": 40.7,
+      "sourceCount": 1,
+      "matches": [
+        {
+          "name": "汇川技术",
+          "market": "A股",
+          "rank": 532,
+          "score": 15.8,
+          "source": "东方财富个股最新人气排名"
+        },
+        {
+          "name": "三花智控",
+          "market": "A股",
+          "rank": 147,
+          "score": 40.7,
+          "source": "东方财富个股最新人气排名"
+        }
+      ],
+      "score": 40.7,
+      "heatChange1d": 18.9,
+      "heatChange3d": 11.8,
+      "heatChange7d": -16.4
+    },
+    "消费": {
+      "heatPercentile": 61.0,
+      "sourceCount": 1,
+      "matches": [
+        {
+          "name": "贵州茅台",
           "market": "A股",
           "rank": 65,
           "score": 61.0,
           "source": "东方财富个股最新人气排名"
         },
         {
-          "name": "中际旭创",
-          "market": "A股",
-          "rank": 41,
-          "score": 71.4,
-          "source": "东方财富个股最新人气排名"
-        }
-      ],
-      "score": 71.4,
-      "heatChange1d": 16.2,
-      "heatChange3d": 5.2,
-      "heatChange7d": 15.5
-    },
-    "HBM / 存储": {
-      "heatPercentile": 38.6,
-      "sourceCount": 1,
-      "matches": [
-        {
-          "name": "浪潮信息",
-          "market": "A股",
-          "rank": 160,
-          "score": 38.6,
-          "source": "东方财富个股最新人气排名"
-        }
-      ],
-      "score": 38.6,
-      "heatChange1d": 16.7,
-      "heatChange3d": 23.0,
-      "heatChange7d": 23.6
-    },
-    "创新药": {
-      "heatPercentile": 21.9,
-      "sourceCount": 1,
-      "matches": [
-        {
-          "name": "恒瑞医药",
-          "market": "A股",
-          "rank": 357,
-          "score": 21.9,
-          "source": "东方财富个股最新人气排名"
-        }
-      ],
-      "score": 21.9,
-      "heatChange1d": -5.5,
-      "heatChange3d": -2.1,
-      "heatChange7d": 0.7
-    },
-    "化工": {
-      "heatPercentile": 14.7,
-      "sourceCount": 1,
-      "matches": [
-        {
-          "name": "万华化学",
-          "market": "A股",
-          "rank": 583,
-          "score": 14.7,
-          "source": "东方财富个股最新人气排名"
-        }
-      ],
-      "score": 14.7,
-      "heatChange1d": -12.9,
-      "heatChange3d": 0.0,
-      "heatChange7d": -3.8
-    },
-    "半导体": {
-      "heatPercentile": 28.2,
-      "sourceCount": 1,
-      "matches": [
-        {
-          "name": "中芯国际",
-          "market": "A股",
-          "rank": 256,
-          "score": 28.2,
-          "source": "东方财富个股最新人气排名"
-        }
-      ],
-      "score": 28.2,
-      "heatChange1d": 7.0,
-      "heatChange3d": -11.3,
-      "heatChange7d": 5.4
-    },
-    "工业": {
-      "heatPercentile": 18.7,
-      "sourceCount": 1,
-      "matches": [
-        {
-          "name": "三一重工",
-          "market": "A股",
-          "rank": 437,
-          "score": 18.7,
-          "source": "东方财富个股最新人气排名"
-        }
-      ],
-      "score": 18.7,
-      "heatChange1d": 4.5,
-      "heatChange3d": -0.7,
-      "heatChange7d": 8.5
-    },
-    "新能源": {
-      "heatPercentile": 53.5,
-      "sourceCount": 1,
-      "matches": [
-        {
-          "name": "宁德时代",
-          "market": "A股",
-          "rank": 88,
-          "score": 53.5,
-          "source": "东方财富个股最新人气排名"
-        },
-        {
-          "name": "比亚迪",
-          "market": "A股",
-          "rank": 175,
-          "score": 36.5,
-          "source": "东方财富个股最新人气排名"
-        }
-      ],
-      "score": 53.5,
-      "heatChange1d": -12.3,
-      "heatChange3d": 1.7,
-      "heatChange7d": 21.6
-    },
-    "有色 / 铜": {
-      "heatPercentile": 94.3,
-      "sourceCount": 1,
-      "matches": [
-        {
-          "name": "紫金矿业",
-          "market": "A股",
-          "rank": 12,
-          "score": 90.1,
-          "source": "东方财富个股最新人气排名"
-        },
-        {
-          "name": "洛阳钼业",
-          "market": "A股",
-          "rank": 7,
-          "score": 94.3,
-          "source": "东方财富个股最新人气排名"
-        }
-      ],
-      "score": 94.3,
-      "heatChange1d": 50.2,
-      "heatChange3d": 60.7,
-      "heatChange7d": 66.1
-    },
-    "机器人": {
-      "heatPercentile": 43.9,
-      "sourceCount": 1,
-      "matches": [
-        {
-          "name": "汇川技术",
-          "market": "A股",
-          "rank": 623,
-          "score": 13.9,
-          "source": "东方财富个股最新人气排名"
-        },
-        {
-          "name": "三花智控",
-          "market": "A股",
-          "rank": 129,
-          "score": 43.9,
-          "source": "东方财富个股最新人气排名"
-        }
-      ],
-      "score": 43.9,
-      "heatChange1d": 22.1,
-      "heatChange3d": 15.0,
-      "heatChange7d": -13.2
-    },
-    "消费": {
-      "heatPercentile": 54.6,
-      "sourceCount": 1,
-      "matches": [
-        {
-          "name": "贵州茅台",
-          "market": "A股",
-          "rank": 84,
-          "score": 54.6,
-          "source": "东方财富个股最新人气排名"
-        },
-        {
           "name": "美的集团",
           "market": "A股",
-          "rank": 370,
-          "score": 21.3,
+          "rank": 351,
+          "score": 22.2,
           "source": "东方财富个股最新人气排名"
         },
         {
           "name": "立讯精密",
           "market": "A股",
-          "rank": 115,
-          "score": 46.7,
+          "rank": 153,
+          "score": 39.7,
           "source": "东方财富个股最新人气排名"
         }
       ],
-      "score": 54.6,
-      "heatChange1d": -21.2,
-      "heatChange3d": 0.3,
-      "heatChange7d": 6.3
+      "score": 61.0,
+      "heatChange1d": -14.8,
+      "heatChange3d": 6.7,
+      "heatChange7d": 12.7
     },
     "能源": {
-      "heatPercentile": 18.6,
+      "heatPercentile": 20.2,
       "sourceCount": 1,
       "matches": [
         {
           "name": "中国神华",
           "market": "A股",
-          "rank": 438,
-          "score": 18.6,
+          "rank": 396,
+          "score": 20.2,
           "source": "东方财富个股最新人气排名"
         }
       ],
-      "score": 18.6,
-      "heatChange1d": -20.8,
-      "heatChange3d": 0.2,
-      "heatChange7d": -1.1
+      "score": 20.2,
+      "heatChange1d": -19.2,
+      "heatChange3d": 1.8,
+      "heatChange7d": 0.5
     },
     "金融": {
-      "heatPercentile": 26.7,
+      "heatPercentile": 25.2,
       "sourceCount": 1,
       "matches": [
         {
           "name": "中国平安",
           "market": "A股",
-          "rank": 276,
-          "score": 26.7,
+          "rank": 298,
+          "score": 25.2,
           "source": "东方财富个股最新人气排名"
         },
         {
           "name": "招商银行",
           "market": "A股",
-          "rank": 279,
-          "score": 26.5,
+          "rank": 310,
+          "score": 24.4,
           "source": "东方财富个股最新人气排名"
         },
         {
           "name": "华泰证券",
           "market": "A股",
-          "rank": 926,
-          "score": 9.8,
+          "rank": 1050,
+          "score": 8.7,
           "source": "东方财富个股最新人气排名"
         }
       ],
-      "score": 26.7,
-      "heatChange1d": -8.0,
-      "heatChange3d": -0.4,
-      "heatChange7d": 6.7
+      "score": 25.2,
+      "heatChange1d": -9.5,
+      "heatChange3d": -1.9,
+      "heatChange7d": 5.2
     }
   }
 }
