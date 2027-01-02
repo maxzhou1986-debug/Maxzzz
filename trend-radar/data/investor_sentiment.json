@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2027-01-01T20:27:02.271362+00:00",
+  "updatedAt": "2027-01-02T01:34:45.741313+00:00",
   "source": "雪球AI公开热股1小时热度",
   "method": "个股热度/全榜最高热度归一化；板块取代表股最高值",
   "stocks": {
-    "SZ002594": {
-      "rawHeat": 260.0,
+    "ANT": {
+      "rawHeat": 1245.0,
       "score": 100
     },
-    "ANT": {
-      "rawHeat": 198.0,
-      "score": 76.2
+    "SH601919": {
+      "rawHeat": 1224.0,
+      "score": 98.3
+    },
+    "SH601872": {
+      "rawHeat": 1193.0,
+      "score": 95.8
     },
     "SH601899": {
-      "rawHeat": 155.0,
-      "score": 59.6
+      "rawHeat": 1055.0,
+      "score": 84.7
     },
-    "SZ300454": {
-      "rawHeat": 150.0,
-      "score": 57.7
-    },
-    "SH601919": {
-      "rawHeat": 134.0,
-      "score": 51.5
+    "SZ002594": {
+      "rawHeat": 828.0,
+      "score": 66.5
     },
     "NVDA": {
-      "rawHeat": 131.0,
-      "score": 50.4
+      "rawHeat": 616.0,
+      "score": 49.5
     }
   },
   "sectors": {
     "CPO": null,
     "HBM / 存储": null,
     "AI芯片": {
-      "score": 50.4,
-      "heatChange1d": -4.7,
-      "heatChange3d": -14.0,
+      "score": 49.5,
+      "heatChange1d": -0.9,
+      "heatChange3d": -27.5,
       "sampleCount": 1,
-      "rawMaxHeat": 131.0,
+      "rawMaxHeat": 616.0,
       "matchedCodes": [
         "NVDA"
       ]
